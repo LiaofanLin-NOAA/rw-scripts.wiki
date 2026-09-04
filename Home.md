@@ -10,5 +10,5 @@
 
 ## Quick Reference
 
-- [NetCDF Quick Commands](https://github.com/LiaofanLin-NOAA/rw-scripts/wiki/NetCDF-Quick-Commands)
+- [Quick Python Commands](https://github.com/LiaofanLin-NOAA/rw-scripts/wiki/NetCDF-Quick-Commands)
   Short Python and command-line examples for inspecting NetCDF files.
