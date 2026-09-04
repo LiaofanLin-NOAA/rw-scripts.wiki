@@ -7,7 +7,7 @@
 
 
 
-```markdown
+
 ## Quick Reference
 
 - [NetCDF Quick Commands](https://github.com/LiaofanLin-NOAA/rw-scripts/wiki/NetCDF-Quick-Commands)
